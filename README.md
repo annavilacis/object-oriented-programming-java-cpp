@@ -1,6 +1,6 @@
 # Object-Oriented Programming — Java & C++
 
-Two collaborative object-oriented programming projects developed for the Object-Oriented Programming course at Universitat Pompeu Fabra (UPF) in 2024 and 2025.
+Two object-oriented programming projects developed for the Object-Oriented Programming course.
 
 The projects demonstrate the progressive design and implementation of object-oriented systems in Java, followed by corresponding C++ implementations. The two applications address different domains: a Logo-style graphics interpreter and a linear regression framework.
 
@@ -59,7 +59,7 @@ object-oriented-programming-java-cpp/
 └── README.md
 ```
 
-The lab directories are separate snapshots of the progressive implementations. Some classes appear in multiple directories intentionally so each stage retains its original source files and context. Original lab reports are included where available.
+The lab directories are separate snapshots of the progressive implementations. Some classes appear in multiple directories intentionally.
 
 ## Exploring the final implementations
 
@@ -105,8 +105,7 @@ g++ -std=c++17 TestLearner.cpp -o test-learner
 ./test-learner
 ```
 
-Both C++ test source files passed a GCC C++17 syntax check when preparing this portfolio. The Java implementations and runtime behavior have not been independently validated for this presentation.
 
 ## Academic context
 
-Both projects were developed collaboratively as original academic coursework. The source files and available lab reports are preserved without content modifications. Reports are in Catalan. The source collection retains the progressive stages of each project while excluding local IDE settings, Git metadata, generated debug artifacts and unrelated exam practice.
+Both projects were developed as original academic coursework. The source collection retains the progressive stages of each project while excluding local IDE settings, Git metadata and generated debug artifacts.
